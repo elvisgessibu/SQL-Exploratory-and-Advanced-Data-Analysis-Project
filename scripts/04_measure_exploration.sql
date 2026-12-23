@@ -25,4 +25,4 @@ SELECT COUNT(product_key) AS total_product FROM gold.dim_products;
 SELECT COUNT(customer_key) AS total_customers FROM gold.dim_customers;
 
 -- Find the total number of customers that has placed an order
-SELECT COUNT(DISTINCT(customer_key)) AS total_customers_for_ordering FROM gold.fact_sales
+SELECT COUNT(DISTINCT(customer_key)) AS total_customers_for_ordering FROM gold.fact_sales;
