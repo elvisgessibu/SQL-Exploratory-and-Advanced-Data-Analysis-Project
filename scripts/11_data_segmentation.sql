@@ -62,4 +62,4 @@ FROM(
 		END customer_segment
 	FROM customer_spending)T
 GROUP BY customer_segment
-ORDER BY total_customers DESC
+ORDER BY total_customers DESC;
