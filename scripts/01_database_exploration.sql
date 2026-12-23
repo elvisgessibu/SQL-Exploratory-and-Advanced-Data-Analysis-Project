@@ -10,7 +10,7 @@ Table used:
   - INFORMATION_SCHEMA.TABLES
   - INFORMATION_SCHEMA.COLUMNS
 ========================================
-/*
+*/
 
 -- Explore All Tables in the Database
 SELECT
