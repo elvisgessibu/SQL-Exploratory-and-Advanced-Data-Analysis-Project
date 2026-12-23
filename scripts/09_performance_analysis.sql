@@ -41,4 +41,4 @@ CASE
 	WHEN current_sales - LAG(current_sales) OVER(PARTITION BY product_name ORDER BY product_name, order_year) < 0 THEN 'Decrease'
 	ELSE 'No change'
 END py_change
-FROM yearly_prodcut_sales
+FROM yearly_prodcut_sales;
